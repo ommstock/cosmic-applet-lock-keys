@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Lock Keys Applet
+Comment=Lock Keys (Num Lock & Caps Lock) indicator for the COSMIC Desktop
+Type=Application
+Icon=com.system76.CosmicAppletLockKeys
+Exec=cosmic-applet-lock-keys %F
+Terminal=false
+StartupNotify=true
+Categories=COSMIC
+Keywords=COSMIC;NumLock;CapsLock;Keyboard;Lock;
+NoDisplay=true
+X-CosmicApplet=true
+X-CosmicHoverPopup=Auto
+MimeType=
