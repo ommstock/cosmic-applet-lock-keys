@@ -1,0 +1,15 @@
+app-title = Applet Bloqueo de Teclas
+app-comment = Indicador de Bloq Num y Bloq Mayús para el escritorio COSMIC™
+app-keywords = Bloqueo;BloqNum;BloqMayus;Teclado;Indicador;
+num-lock = Bloqueo Numérico
+caps-lock = Bloqueo de Mayúsculas
+scroll-lock = Bloqueo de Desplazamiento
+status-on = ACTIVO
+status-off = INACTIVO
+status-active = Activo
+status-inactive = Inactivo
+lock-status = Estado de Bloqueo
+show-num-lock = Mostrar Bloq Num en el panel
+show-caps-lock = Mostrar Bloq Mayús en el panel
+show-scroll-lock = Mostrar Bloq Despl en el panel
+settings = Configuración

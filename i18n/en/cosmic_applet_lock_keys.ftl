@@ -1,0 +1,15 @@
+app-title = Lock Keys Applet
+app-comment = Lock Keys (Num Lock & Caps Lock) indicator applet for the COSMIC™ desktop
+app-keywords = Lock;NumLock;CapsLock;Keyboard;Indicator;
+num-lock = Num Lock
+caps-lock = Caps Lock
+scroll-lock = Scroll Lock
+status-on = ON
+status-off = OFF
+status-active = Active
+status-inactive = Inactive
+lock-status = Lock Keys Status
+show-num-lock = Show Num Lock in panel
+show-caps-lock = Show Caps Lock in panel
+show-scroll-lock = Show Scroll Lock in panel
+settings = Settings
