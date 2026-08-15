@@ -1,0 +1,15 @@
+app-title = Lås tangenter Applet
+app-comment = Lås tangenter (Num Lock & Caps Lock) indikatorapplet för COSMIC™-skrivbordet
+app-keywords = Lås;NumLock;CapsLock;Tangentbord;Indikator;
+num-lock = Num Lock
+caps-lock = Caps Lock
+scroll-lock = Scroll Lock
+status-on = AV
+status-off = PÅ
+status-active = Aktiv
+status-inactive = Inaktiv
+lock-status = Lås tangenterna status
+show-num-lock = Visa Num Lock i panel
+show-caps-lock = Visa Caps Lock i panel
+show-scroll-lock = Visa Scroll Lock i panel
+settings = Inställningar
